@@ -1,0 +1,382 @@
+/* ── Sub Nav ── */
+.ride-subnav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 0.75rem 2.5rem;
+  background: #0a0a0a;
+  border-bottom: 1px solid #1a1a2e;
+  overflow-x: auto;
+}
+.subnav-title { font-weight: 700; font-size: 1rem; color: #fff; white-space: nowrap; }
+.subnav-links { display: flex; gap: 1.5rem; }
+.subnav-links a { font-size: 0.88rem; color: #888; text-decoration: none; white-space: nowrap; transition: color 0.2s; }
+.subnav-links a:hover { color: #1a73e8; }
+
+/* ── Hero ── */
+.hero {
+  position: relative;
+  min-height: 92vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.78) 40%, rgba(0,0,0,0.25) 100%);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 4rem 2.5rem;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+.hero-left { flex: 1; max-width: 520px; }
+.hero-location { font-size: 0.9rem; color: rgba(255,255,255,0.8); margin-bottom: 1rem; }
+.change-city { color: #60a5fa; text-decoration: underline; cursor: pointer; margin-left: 0.4rem; }
+.hero h1 { font-size: 3.2rem; font-weight: 800; color: #fff; line-height: 1.15; margin-bottom: 0.75rem; }
+.hero-sub { font-size: 1rem; color: rgba(255,255,255,0.75); margin-bottom: 1.8rem; }
+
+/* ── Booking Card ── */
+.booking-card {
+  background: rgba(255,255,255,0.97);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  width: 360px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.35);
+  flex-shrink: 0;
+}
+.pickup-time {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #e8edf5;
+  border: none;
+  border-radius: 50px;
+  padding: 0.5rem 1.2rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  color: #000;
+  transition: background 0.2s;
+}
+.pickup-time:hover { background: #d0d9ec; }
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  gap: 0.75rem;
+  border: 1.5px solid #e0e0e0;
+  transition: border-color 0.2s;
+}
+.input-group:focus-within { border-color: #1a73e8; }
+.input-group input { border: none; outline: none; font-size: 0.95rem; color: #333; flex: 1; background: transparent; }
+.dot { width: 10px; height: 10px; flex-shrink: 0; }
+.dot-circle { border-radius: 50%; background: #1a73e8; }
+.dot-square { border-radius: 2px; background: #000; }
+.locate-icon { color: #1a73e8; font-size: 1.1rem; cursor: pointer; }
+.divider-line { height: 1px; background: #e0e0e0; margin: 0 0.5rem; }
+.see-prices-btn {
+  background: #ccc;
+  color: #666;
+  padding: 0.9rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  cursor: not-allowed;
+  transition: background 0.2s, color 0.2s;
+  margin-top: 0.3rem;
+}
+.see-prices-btn.active { background: #1a73e8; color: #fff; cursor: pointer; }
+.see-prices-btn.active:hover { background: #1558c0; }
+
+/* ── Driver Card ── */
+.driver-card {
+  position: absolute;
+  bottom: 2rem;
+  left: 2.5rem;
+  z-index: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+.driver-avatar { font-size: 1.8rem; }
+.driver-name { font-size: 0.88rem; font-weight: 700; color: #000; }
+.driver-rating { font-size: 0.78rem; color: #555; }
+
+/* ── Stats Bar ── */
+.stats-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: #1a73e8;
+  flex-wrap: wrap;
+}
+.stat-item { display: flex; flex-direction: column; align-items: center; padding: 0 2.5rem; }
+.stat-item strong { font-size: 1.8rem; font-weight: 800; color: #fff; }
+.stat-item span { font-size: 0.82rem; color: rgba(255,255,255,0.8); margin-top: 0.2rem; }
+.stat-divider { width: 1px; height: 40px; background: rgba(255,255,255,0.3); }
+
+/* ── Shared ── */
+.section-sub { color: #666; font-size: 1rem; margin-top: 0.5rem; margin-bottom: 2.5rem; text-align: center; }
+
+/* ── Features ── */
+.features { padding: 5rem 2.5rem; background: #060d1f; text-align: center; }
+.features h2 { font-size: 2rem; font-weight: 800; color: #fff; }
+.features-grid { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+.feature-card {
+  background: #0f1b35;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  width: 200px;
+  text-align: center;
+  border: 1px solid #1a2a4a;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.feature-card:hover { transform: translateY(-6px); border-color: #1a73e8; }
+.feature-card .icon { font-size: 2.5rem; margin-bottom: 1rem; }
+.feature-card h3 { font-size: 0.95rem; color: #1a73e8; margin-bottom: 0.5rem; font-weight: 700; }
+.feature-card p { font-size: 0.82rem; color: #888; line-height: 1.5; }
+
+/* ── How It Works ── */
+.how-it-works { padding: 5rem 2.5rem; background: #0a0f1e; text-align: center; }
+.how-it-works h2 { font-size: 2rem; font-weight: 800; color: #fff; }
+.steps-grid { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; }
+.step-card {
+  background: #0f1b35;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  width: 220px;
+  text-align: left;
+  border: 1px solid #1a2a4a;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+.step-card:hover { box-shadow: 0 8px 32px rgba(26,115,232,0.15); border-color: #1a73e8; }
+.step-num { font-size: 2.5rem; font-weight: 900; color: #1a73e8; opacity: 0.4; margin-bottom: 0.75rem; }
+.step-card h3 { font-size: 1rem; font-weight: 700; color: #fff; margin-bottom: 0.5rem; }
+.step-card p { font-size: 0.85rem; color: #666; line-height: 1.6; }
+
+/* ── Perks Section ── */
+.perks-section {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  padding: 5rem 2.5rem;
+  background: #060d1f;
+  flex-wrap: wrap;
+}
+.perks-left { flex: 1; max-width: 500px; }
+.perks-label { font-size: 0.85rem; font-weight: 700; color: #1a73e8; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.75rem; }
+.perks-left h2 { font-size: 2.2rem; font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: 0.75rem; }
+.perks-sub { font-size: 1rem; color: #666; margin-bottom: 2rem; }
+.perks-list { list-style: none; padding: 0; margin: 0 0 2rem; display: flex; flex-direction: column; gap: 1rem; }
+.perks-list li { display: flex; align-items: center; gap: 0.75rem; font-size: 0.95rem; color: #ccc; }
+.perk-icon { font-size: 1.2rem; width: 36px; height: 36px; background: #0f1b35; border: 1px solid #1a2a4a; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.perks-actions { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+.perks-cta {
+  background: #1a73e8; color: #fff;
+  padding: 0.85rem 2rem; border-radius: 50px;
+  font-weight: 700; font-size: 1rem; border: none; cursor: pointer;
+  transition: background 0.2s;
+}
+.perks-cta:hover { background: #1558c0; }
+.perks-link { font-size: 0.95rem; color: #1a73e8; font-weight: 600; }
+.perks-link:hover { text-decoration: underline; }
+.perks-right { flex: 1; display: flex; justify-content: center; }
+.perks-phone {
+  background: #0f1b35;
+  border-radius: 24px;
+  box-shadow: 0 16px 60px rgba(0,0,0,0.4);
+  padding: 1.5rem;
+  width: 300px;
+  border: 1px solid #1a2a4a;
+}
+.phone-header {
+  display: flex; justify-content: space-between;
+  font-size: 0.78rem; color: #666; margin-bottom: 1rem;
+  padding-bottom: 0.75rem; border-bottom: 1px solid #1a2a4a;
+}
+.phone-rides { display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1rem; }
+.phone-ride-row {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem; border-radius: 12px;
+  border: 1.5px solid #1a2a4a; cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.phone-ride-row.selected { border-color: #1a73e8; background: #0d1e40; }
+.phone-ride-icon { font-size: 1.5rem; }
+.phone-ride-info { flex: 1; }
+.phone-ride-label { display: block; font-size: 0.88rem; font-weight: 700; color: #fff; }
+.phone-ride-eta { font-size: 0.75rem; color: #666; }
+.phone-ride-price { font-size: 0.88rem; font-weight: 700; color: #1a73e8; }
+.phone-select-btn {
+  width: 100%; background: #1a73e8; color: #fff;
+  border: none; padding: 0.85rem; border-radius: 50px;
+  font-weight: 700; font-size: 0.9rem; cursor: pointer;
+  transition: background 0.2s;
+}
+.phone-select-btn:hover { background: #1558c0; }
+
+/* ── Ride Options ── */
+.ride-options { padding: 5rem 2.5rem; background: #0a0f1e; }
+.ride-options-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.ride-options-header h2 { font-size: 2rem; font-weight: 800; color: #fff; }
+.ride-options-header .section-sub { text-align: left; margin-bottom: 0; }
+.carousel-arrows { display: flex; gap: 0.75rem; align-items: center; }
+.arrow-btn {
+  width: 44px; height: 44px; border-radius: 50%;
+  border: 1.5px solid #1a2a4a; background: #0f1b35;
+  color: #fff; font-size: 1.1rem; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.2s, border-color 0.2s;
+}
+.arrow-btn:hover { border-color: #1a73e8; background: #1a73e8; }
+.arrow-btn.active { background: #1a73e8; color: #fff; border-color: #1a73e8; }
+.options-carousel {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+  scrollbar-width: none;
+}
+.options-carousel::-webkit-scrollbar { display: none; }
+.option-card {
+  background: #0f1b35;
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+  min-width: 220px;
+  text-align: center;
+  border: 1.5px solid #1a2a4a;
+  position: relative;
+  cursor: pointer;
+  scroll-snap-align: start;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  flex-shrink: 0;
+}
+.option-card:hover { box-shadow: 0 8px 32px rgba(26,115,232,0.2); border-color: #1a73e8; }
+.option-card.featured { border-color: #1a73e8; box-shadow: 0 4px 24px rgba(26,115,232,0.25); }
+.option-badge {
+  position: absolute; top: -12px; left: 50%;
+  transform: translateX(-50%);
+  background: #1a73e8; color: #fff;
+  font-size: 0.72rem; font-weight: 700;
+  padding: 0.25rem 0.8rem; border-radius: 50px; white-space: nowrap;
+}
+.option-car-icon { font-size: 3rem; margin-bottom: 1rem; position: relative; display: inline-block; }
+.car-badge { position: absolute; top: -4px; right: -10px; font-size: 1rem; }
+.option-card h3 { font-size: 1rem; font-weight: 800; color: #fff; margin-bottom: 0.4rem; }
+.option-card p { font-size: 0.82rem; color: #666; margin-bottom: 1rem; }
+.option-tags { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-direction: column; gap: 0.3rem; }
+.option-tags li { font-size: 0.8rem; color: #888; }
+.option-price { font-size: 1rem; font-weight: 800; color: #1a73e8; }
+.options-note { font-size: 0.8rem; color: #555; margin-top: 1.5rem; }
+
+/* ── Testimonials ── */
+.testimonials { padding: 5rem 2.5rem; background: #060d1f; text-align: center; }
+.testimonials h2 { font-size: 2rem; font-weight: 800; color: #fff; margin-bottom: 2.5rem; }
+.testimonials-grid { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+.testimonial-card {
+  background: #0f1b35;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 280px;
+  text-align: left;
+  border: 1px solid #1a2a4a;
+  transition: border-color 0.2s;
+}
+.testimonial-card:hover { border-color: #1a73e8; }
+.stars { font-size: 1rem; margin-bottom: 0.75rem; }
+.testimonial-card p { font-size: 0.9rem; color: #aaa; line-height: 1.6; margin-bottom: 1.25rem; font-style: italic; }
+.testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+.author-avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: #1a73e8; color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 1rem; flex-shrink: 0;
+}
+.testimonial-author strong { display: block; font-size: 0.88rem; color: #fff; }
+.testimonial-author span { font-size: 0.78rem; color: #666; }
+
+/* ── CTA ── */
+.cta-section {
+  padding: 5rem 2.5rem;
+  background: linear-gradient(135deg, #0d1b3e, #1a73e8);
+  text-align: center;
+}
+.cta-section h2 { font-size: 2.2rem; font-weight: 800; color: #fff; margin-bottom: 0.75rem; }
+.cta-section p { color: rgba(255,255,255,0.8); font-size: 1rem; margin-bottom: 2rem; }
+.cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+.cta-primary {
+  background: #fff; color: #1a73e8;
+  padding: 0.9rem 2.5rem; border-radius: 50px;
+  font-weight: 700; font-size: 1rem; border: none; cursor: pointer;
+  transition: transform 0.2s;
+}
+.cta-primary:hover { transform: scale(1.04); }
+.cta-secondary {
+  background: transparent; color: #fff;
+  padding: 0.9rem 2.5rem; border-radius: 50px;
+  font-weight: 700; font-size: 1rem;
+  border: 2px solid rgba(255,255,255,0.6); cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.cta-secondary:hover { border-color: #fff; background: rgba(255,255,255,0.1); }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .hero { min-height: 100vh; }
+  .hero-content { flex-direction: column; padding: 2.5rem 1.5rem; gap: 2rem; }
+  .hero h1 { font-size: 2.2rem; }
+  .booking-card { width: 100%; }
+  .driver-card { left: 1.5rem; bottom: 1.5rem; }
+  .stats-bar { padding: 1.5rem 1rem; }
+  .stat-item { padding: 0 1rem; }
+  .stat-divider { display: none; }
+  .ride-subnav { padding: 0.75rem 1rem; }
+  .features { padding: 3rem 1.5rem; }
+  .features-grid { gap: 1rem; }
+  .feature-card { width: calc(50% - 0.5rem); }
+  .how-it-works { padding: 3rem 1.5rem; }
+  .steps-grid { gap: 1rem; }
+  .step-card { width: 100%; }
+  .perks-section { flex-direction: column; padding: 3rem 1.5rem; gap: 2.5rem; }
+  .perks-phone { width: 100%; max-width: 340px; }
+  .ride-options { padding: 3rem 1.5rem; }
+  .testimonials { padding: 3rem 1.5rem; }
+  .testimonial-card { width: 100%; }
+  .cta-section { padding: 3rem 1.5rem; }
+  .cta-section h2 { font-size: 1.7rem; }
+}
+
+@media (max-width: 480px) {
+  .feature-card { width: 100%; }
+  .stat-item strong { font-size: 1.4rem; }
+}
